@@ -10,6 +10,8 @@ A multiplication is then done between the three indexes (IDs).
 
 Keeping track of ties was important in this one :^)
 
+O(n) time complexity
+
 ### Possible improvements
 
 - Dynamic array if IDs are any length
@@ -17,3 +19,5 @@ Keeping track of ties was important in this one :^)
 ## Part 2
 
 Least common ID search. Inverse logic where we check for < instead of >. Need to check IDs that appear more than 0 times to avoid invalid ones.
+
+O(n) time complexity
